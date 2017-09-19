@@ -23,6 +23,8 @@ Analisar os dados ṕlanejados pelo grupo com o objetivo de melhorar a precisão
 ## Identificar os sub-objetivos
 
 ## Identificar as entidades e atributos associados
+Uma entidade é um objeto, ou um evento. Um atributo é uma característica ou propriedade de uma entidade. Exemplos de atributos são a área de um quarto, o tempo de uma viagem ou o custo de um projeto de desenvolvimento de um software. Na engenharia de software existe 3 classes de entidade: processos, produtos e recursos, o processo são as atividades relacionadas ao desenvolvimento de software, produtos são artefatos que resultam de uma atividade do processo, recursos são entidades requeridas para realizar uma atividade do processo.
+Dentro da classe entidade existem dois tipos de atributos, que seria o interno e o externo, a diferença é que no atributo interno o desenvolvedor consegue distinguir somente vendo o código, como o tamanho e a complexibilidade, já os atributos externos só podem ser medidos quando o código é executado, um exemplo seria o número de falhas encontrada pelos usuários.
 
 ## Formalização das metas de medição
 
