@@ -2,8 +2,6 @@
 
 ## Introdução
 Uma conjunto de métricas precisas é sem sentido enquanto os dados não apontarem para uma análise e que possa ser utilizado para prever eventos futuros, definir os objetivos da medição é um passo importante para decidir quais métricas serão utilizadas e quais planos serão adotados para a realização do projeto proposto.
-O trabalho de medição envolve analisar um projeto feito na matéria de Métodos e Desenvolvimento de Software, do semestre de 2017.1, na Universidade de Brasília do Gama, nesta disciplina os alunos são divididos em equipes que buscam criar a solução de um problema real, utilizando técnicas de gestão, como o Scrum e método ágil, junto com ferramentas de programação em equipe, que no caso é o github.
-O foco da disciplina é mostrar todas as etapas presentes na produção de um software, desde o primeiro contato com o cliente até a fase de programação, no qual a medição faz parte dela, pois tudo no software que não é medido não pode ser totalmente controlado, o que geraria bugs futuros no sistema e uma alta taxa de manutenção.
 
 Para uma medição adequada, são definidos pontos-chave, que são metas nesse tipo de abordagem orientada à objetivos, como é o caso. Os pontos chave para uma medição precisa e possivelmente interessantes são as seguintes:
 
@@ -29,6 +27,7 @@ Dentro da classe entidade existem dois tipos de atributos, que seria o interno e
 ## Formalização das metas de medição
 
 ## Conclusão
-
+O trabalho de medição envolve analisar um projeto feito na matéria de Métodos e Desenvolvimento de Software, do semestre de 2017.1, na Universidade de Brasília do Gama, nesta disciplina os alunos são divididos em equipes que buscam criar a solução de um problema real, utilizando técnicas de gestão, como o Scrum e método ágil, junto com ferramentas de programação em equipe, que no caso é o github.
+O foco da disciplina é mostrar todas as etapas presentes na produção de um software, desde o primeiro contato com o cliente até a fase de programação, no qual a medição faz parte dela, pois tudo no software que não é medido não pode ser totalmente controlado, o que geraria bugs futuros no sistema e uma alta taxa de manutenção.
 ## Referências
 [1] ZUBROW, David. Measurement With a Focus: Goal-Driven Software Measurement?. CrossTalk, v. 11, n. 9, p. 24-26, 1998.
