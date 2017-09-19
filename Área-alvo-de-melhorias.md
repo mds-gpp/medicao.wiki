@@ -1,0 +1,1 @@
+A area alvo de melhoria e a equipe de desenvolvimento dos respectivos projetos : escola x, trezentos e sigs, tanto e assim que as metricas sao aplicadas sobtre eles. 
