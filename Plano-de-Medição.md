@@ -1,5 +1,4 @@
-Plano de Medição   
-Versão 1.0
+**Versão 1.1**
 
 ## Histórico de Revisões
  **Versão** | **Data**   | **Descrição da mudança** | **Responsável** |
