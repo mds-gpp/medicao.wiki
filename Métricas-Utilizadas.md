@@ -1,0 +1,1 @@
+As métricas utilizadas são aquelas que estão correlacionadas seja a produtividade seja a qualidade de código. Como  : complexidade ciclomatica,  tamanho dos métodos, burndown e velocity.
