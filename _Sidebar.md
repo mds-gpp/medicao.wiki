@@ -7,6 +7,17 @@
     * [[Home Page (Github Pages)]]
 * [[Equipe]]
 
+### Fase de Definição
+* [[Objetivos da medição]]
+* [[Modelos de Processo de Software]]
+* [[Entrevistas]]
+* [[Questões e Hipóteses]]
+* [[Métricas Utilizadas]]
+* [[Consistência das Métricas e Completude]]
+* [[Plano GQM]]
+* [[Plano de Medição]]
+* [[Plano de Análise]]
+
 ### Metodologia
 * [[Metodologia utilizada]]
 
