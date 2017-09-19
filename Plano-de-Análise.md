@@ -1,0 +1,1 @@
+o plano de analise tera como objetivo analisar tanto a produtividade , quanto a qualidade do  trabalho realizado pelo grupo . estas metricas sendo feitas apartir de medidas indiretas  das metricas ja coletadas no desenvolvimento . e terar-se um historico das metricas ja coletdas tornando possivel propor melhorias no desenvolvimento de novos projetos na  disciplina de gpp/mds.
