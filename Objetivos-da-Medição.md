@@ -7,7 +7,7 @@ Para uma medição adequada, são definidos pontos-chave, que são metas nesse t
 
 * [Identificar os objetivos do projeto](https://github.com/mds-gpp/medicao/wiki/Objetivos-da-medi%C3%A7%C3%A3o#identificar-os-objetivos-do-projeto);
 * [Identificar o que deve ser aprendido e ensinado](https://github.com/mds-gpp/medicao/wiki/Objetivos-da-medi%C3%A7%C3%A3o#identificar-o-que-deve-ser-aprendido-e-ensinado);
-* [Identificar os sub-objetivos](https://github.com/mds-gpp/medicao/wiki/Objetivos-da-medi%C3%A7%C3%A3o#identificar-os-sub-objetivos);
+* [Justificativa](https://github.com/mds-gpp/medicao/wiki/Objetivos-da-medi%C3%A7%C3%A3o#identificar-os-sub-objetivos);
 * [Identificar as entidades e atributos associados](https://github.com/mds-gpp/medicao/wiki/Objetivos-da-medi%C3%A7%C3%A3o#identificar-as-entidades-e-atributos-associados);
 * [Formalização das metas de medição](https://github.com/mds-gpp/medicao/wiki/Objetivos-da-medi%C3%A7%C3%A3o#formaliza%C3%A7%C3%A3o-das-metas-de-medi%C3%A7%C3%A3o). 
 
@@ -18,7 +18,11 @@ Analisar os dados ṕlanejados pelo grupo com o objetivo de melhorar a precisão
 
 ## Identificar o que deve ser aprendido e ensinado
 
-## Identificar os sub-objetivos
+## Justificativa
+O processo de medir um software ajuda na identificação de pontos positivos e falhos da organização, na tomada de decisão baseada em fatos e a prever melhor a entrega de produtos, assim como no ciclo da melhoria de processo, o que torna todo o gerenciamento mais controlável e previsível, como em casos reais a qualidade do produto influencia diretamente na competitividade de mercado, principalmente em satisfazer as necessidades e requisitos dos clientes, a medição se tornou um dos fundamentos básicos para garantir a entrega segura do sistema, existe várias razões para que as empresas adotem esse comportamento de medir um processo, tais como: avaliar o andamento do projeto em relação aos planos, direcionar ações baseado nas informações coletadas e analisadas, identificar gargalos no processo que possam vir a causar impedimentos ou queda na qualidade do produto final.<br />
+Quando se pensa em projetar algo no ramo de TI(Tecnologia da Informação) sem testar o código e sem definição de arquitetura e padrões de programação, a empresa terá grandes chances de perder dinheiro e ter que recomeçar todo o processo após certo tempo.
+
+
 
 ## Identificar as entidades e atributos associados
 Uma entidade é um objeto, ou um evento. Um atributo é uma característica ou propriedade de uma entidade. Exemplos de atributos são a área de um quarto, o tempo de uma viagem ou o custo de um projeto de desenvolvimento de um software. Na engenharia de software existe 3 classes de entidade: processos, produtos e recursos, o processo são as atividades relacionadas ao desenvolvimento de software, produtos são artefatos que resultam de uma atividade do processo, recursos são entidades requeridas para realizar uma atividade do processo.
