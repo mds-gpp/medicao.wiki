@@ -5,7 +5,13 @@
 * [[Projeto]]
     * [[Políticas de Repositório]]
     * [[Home Page (Github Pages)]]
-* [Equipe](https://github.com/mds-gpp/medicao/wiki/Time-GQM)
+
+### Fase de Planejamento
+* [Time GQM](https://github.com/mds-gpp/medicao/wiki/Time-GQM)
+* [[Área alvo de melhorias]]
+* [[Projeto Escolhido]]
+* [[Plano de Projeto]]
+* [Treinamento]]
 
 ### Fase de Definição
 * [Objetivos da medição](https://github.com/mds-gpp/medicao/wiki/Objetivos-da-Medi%C3%A7%C3%A3o)
