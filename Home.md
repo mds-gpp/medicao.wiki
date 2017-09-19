@@ -19,10 +19,10 @@ O projeto encontrado neste repositório busca condensar, analisar, medir e elenc
 
 | Developer           | Github                                                 | Email                         |
 |---------------------|--------------------------------------------------------|-------------------------------|
-| Emanuel Holanda     | [@](https://github.com/) | email@gmail.com |
-| Giovanni            | [@](https://github.com/) | email@gmail.com |
+| Emanuel Holanda     | [@manueng](https://github.com/manueng) | email@gmail.com |
+| Giovanni            | [@saraivinha97](https://github.com/saraivinha97) | email@gmail.com |
 | Lucas Oliveira      | [@lucaaas](https://github.com/lucaaas)     | lucasoliveira2306@gmail.com |
 | Luiz Guilherme      | [@luizguilherme5](https://github.com/luizguilherme5)   | do.guilherme@hotmail.com      |
-| Miguel Horta        | [@](https://github.com/)  | emai@gmail.com |
+| Miguel Horta        | [@MiguelNery](https://github.com/MiguelNery)  | emai@gmail.com |
 
 #### Universidade de Brasília - Faculdade do Gama - Medição e Análise 2/2017
