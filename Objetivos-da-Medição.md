@@ -1,6 +1,5 @@
-[LINK PARA O GRUPO DO ARTIGO UTILIZADO COMO REFERÊNCIA - APAGAR APÓS](http://www.bfpug.com.br/Exame%20CSMS/GQM/zubrow-goaldriven.pdf)
+[LINK PARA O GRUPO DO ARTIGO UTILIZADO COMO REFERÊNCIA - APAGAR APÓS CONCLUIR](http://www.bfpug.com.br/Exame%20CSMS/GQM/zubrow-goaldriven.pdf)
 
-# Objetivos da Medição Realizada
 ## Introdução
 Uma conjunto de métricas precisas é sem sentido enquanto os dados não apontarem para uma análise e que possa ser utilizado para prever eventos futuros, definir os objetivos da medição é um passo importante para decidir quais métricas serão utilizadas e quais planos serão adotados para a realização do projeto proposto.
 
