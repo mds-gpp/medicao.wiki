@@ -5,7 +5,7 @@
 * [[Projeto]]
     * [[Políticas de Repositório]]
     * [[Home Page (Github Pages)]]
-* [[Equipe]]
+* [Equipe](https://github.com/mds-gpp/medicao/wiki/Time-GQM)
 
 ### Fase de Definição
 * [[Objetivos da medição]]
