@@ -24,4 +24,4 @@ Para uma medição adequada, são definidos pontos-chave, que são metas nesse t
 ## Conclusão
 
 ## Referências
-1. ZUBROW, David. Measurement With a Focus: Goal-Driven Software Measurement?. CrossTalk, v. 11, n. 9, p. 24-26, 1998.
+[1] ZUBROW, David. Measurement With a Focus: Goal-Driven Software Measurement?. CrossTalk, v. 11, n. 9, p. 24-26, 1998.
