@@ -16,6 +16,8 @@ Para uma medição adequada, são definidos pontos-chave, que são metas nesse t
 ## Identificar os objetivos do projeto
 Objetivo de medição - Garantir a precisão e consistência do planejamento
 
+Analisar os dados ṕlanejados pelo grupo com o objetivo de melhorar a precisão das estimativas feitas, com a interpretação dos membros da equipe de Medição e Análise.
+
 ## Identificar o que deve ser aprendido e ensinado
 
 ## Identificar os sub-objetivos
