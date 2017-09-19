@@ -8,7 +8,7 @@
 * [Equipe](https://github.com/mds-gpp/medicao/wiki/Time-GQM)
 
 ### Fase de Definição
-* [[Objetivos da medição]]
+* [Objetivos da medição](https://github.com/mds-gpp/medicao/wiki/Objetivos-da-Medi%C3%A7%C3%A3o)
 * [[Modelos de Processo de Software]]
 * [[Entrevistas]]
 * [[Questões e Hipóteses]]
