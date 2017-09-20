@@ -12,6 +12,7 @@
 * [[Projeto Escolhido]]
 * [[Plano de Projeto]]
 * [[Treinamento]]
+* [[Fundamentação Teórica]]
 
 ### Fase de Definição
 * [Objetivos da medição](https://github.com/mds-gpp/medicao/wiki/Objetivos-da-Medi%C3%A7%C3%A3o)
