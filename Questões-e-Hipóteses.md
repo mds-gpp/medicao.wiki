@@ -1,3 +1,7 @@
+| Data | Versão | Descrição | Autor(es) |
+|:----:|:------:|:---------:|:-----:|
+|19/09/2017|1.0|Versão inicial|Emanuel|
+
 <h2> Questões de pessoas</h2>
 <p>
 -O conhecimento da equipe está nivelado?<br />
