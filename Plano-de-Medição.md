@@ -22,23 +22,29 @@
 1.	[Métricas Primitivas](https://github.com/mds-gpp/medicao/wiki/Plano-de-Medi%C3%A7%C3%A3o#m%C3%A9tricas-primitivas)    
 1.1	[Modelo para uma métrica primitiva](https://github.com/mds-gpp/medicao/wiki/Plano-de-Medi%C3%A7%C3%A3o#modelo-para-uma-m%C3%A9trica-primitiva)    
 1.	[Anexos](https://github.com/mds-gpp/medicao/wiki/Plano-de-Medi%C3%A7%C3%A3o#anexos)    
- 
+
 # Plano de Medição
 ## Introdução
-[The Introdução of the Measurement Plan provides an Visão Geral of the entire document. It includes the Objetivo, Escopo, definitions, acronyms, abbreviations, Referências, and Visão Geral of this Measurement Plan.]
 ###	Objetivo
-[Specify the Objetivo of this Measurement Plan.]
+O principal objetivo deste artefato é detalhar e relatar as atividades de medição e análise e oferecer auxílio ao time GQM na tarefa de registro, controle e análise das métricas dos projetos das matérias de MDS/GPP da turma de 1/2017 e assim elencar e avaliar os conhecimentos e evolução dos alunos e maturidade dos projetos no Campus do Gama da Universidade de Brasília.
 ###	Escopo
-[A brief description of the Escopo of this Measurement Plan; what Project(s) it is associated with and anything else that is affected or influenced by this document.]
+A principal função do projeto de medição é valorar e analisar a maturidade dos projetos de MDS/GPP, analisando as métricas disponibilizadas pelos grupos, que são avaliados em aspectos de qualidade de projeto e código. Este projeto propõe um comparativo, em busca de um parecer sobre a evolução dos conhecimentos na universidade.
+
 ###	Definições, acrônimos e abreviações
 [This subsection provides the definitions of all terms, acronyms, and abbreviations required to properly interpret the Measurement Plan. This information may be provided by reference to the project’s Glossary.]
 ###	Referências
 [This subsection provides a complete list of all documents referenced elsewhere in the Measurement Plan. Identify each document by title, report number if applicable, date, and publishing organization. Specify the sources from which the Referências can be obtained. This information may be provided by reference to an appendix or to another document.]
 ###	Visão Geral
-[This subsection describes what the rest of the Measurement Plan contains and explains how the document is organized.]
+A base deste artefato será baseada na ISO / IEC 15939: 2007 que define um processo de medição aplicável às disciplinas de engenharia e gerenciamento de sistemas e software. O processo é descrito através de um modelo que define as atividades do processo de medição necessárias para especificar adequadamente quais informações de medição são necessárias, como as medidas e os resultados da análise devem ser aplicados e como determinar se os resultados da análise são válidos. O processo de medição é flexível e adaptável às necessidades de diferentes usuários.
 
 ##	Objetivos e Sub-objetivos da Medição
-[State the goals of the measurement program relative to the project in terms of achievement, improvement, and quality.]
+Os quatro principais objetivos das atividades de medição e seus sub-objetivos relacionados estão descritos abaixo: 
+* Estabelecer o processo de medição, atividade a qual são definidos os requisitos para a medição e os recursos que porventura serão utilizados.
+    * A medição ainda deve neste ponto, deve levantar os atores e os responsáveis pela geração dos artefatos a serem medidos.
+* Planejamento do processo de medição, identificando as necessidades e fazendo um planejamento do projeto visando um bom desempenho e uma execução com qualidade.
+    
+* Executar o processo de medição, coletar e analisar os dados para gerar produtos de informação.
+* Avaliar o processo de medição, que são os resultados gerados pela execução do processo e identificar as áreas que precisam de melhorias.
 
 ##	Métricas
 [Enumerate the Métricas that are to be synthesized at regular intervals on the project to support the goals.]
