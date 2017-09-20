@@ -20,7 +20,7 @@ O projeto encontrado neste repositório busca condensar, analisar, medir e elenc
 | Developer           | Github                                                 | Email                         |
 |---------------------|--------------------------------------------------------|-------------------------------|
 | Emanuel Holanda     | [@manueng](https://github.com/manueng) | email@gmail.com |
-| Giovanni            | [@saraivinha97](https://github.com/saraivinha97) | email@gmail.com |
+| Geovanne            | [@saraivinha97](https://github.com/saraivinha97) | geovannessaraiva97@gmail.com |
 | Lucas Oliveira      | [@lucaaas](https://github.com/lucaaas)     | lucasoliveira2306@gmail.com |
 | Luiz Guilherme      | [@luizguilherme5](https://github.com/luizguilherme5)   | do.guilherme@hotmail.com      |
 | Miguel Horta        | [@MiguelNery](https://github.com/MiguelNery)  | emai@gmail.com |
