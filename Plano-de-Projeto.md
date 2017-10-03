@@ -2,7 +2,7 @@
 
 O plano de projeto tem como objetivo descrever a proposta de medição realizada pelo grupo. O grupo é formado por cinco membros que conduzirão e documentarão todo o processo. O programa de medição durará aproximadamente quatro meses, em que os primeiros meses serão coletadas informações para a produção de um planejamento de coleta e análise de dados nos últimos.  
 
-A proposta do grupo é analisar todos os projetos desenvolvidos pelos alunos de MDS e GPP referentes ao primeiro semestre de 2017 com intuito de medir a qualidade dos softwares. É importante ressaltar que todos os projetos já foram finalizados e, portanto, não haverá mudanças (ou sugestões de mudanças) no processo ou no produto final.  
+A proposta do grupo é analisar todos os projetos desenvolvidos pelos alunos de MDS e GPP referentes ao primeiro semestre de 2017 com intuito de medir a qualidade dos softwares. É importante ressaltar que todos os projetos já foram finalizados e, portanto, não haverá mudanças  no processo ou no produto final, embora possam haver sugestões de melhoria nas disciplinas para as próximas turmas.  
 
 Os projetos desenvolvidos foram:  
   1. Cadernos;
@@ -19,7 +19,7 @@ A seguir será apresentada uma breve descrição de cada um desses projetos.
 
 ### 1.1.1 Cadernos  
 
-Cadernos é uma aplicação multiplataforma capaz de organizar, cronologicamente, todas as etapas de uma produção artística. O app permite o compartilhamento de mídia para que ao final da produção seja gerado um caderno de projeto mostrando todas as etapas, desde a ideia até sua concretização.
+   Cadernos é uma aplicação multiplataforma capaz de organizar, cronologicamente, todas as etapas de uma produção artística. O app permite o compartilhamento de mídia para que ao final da produção seja gerado um caderno de projeto mostrando todas as etapas, desde a ideia até sua concretização.
 
 ### 1.1.2 Escola X  
 
