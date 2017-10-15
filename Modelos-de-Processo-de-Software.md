@@ -10,4 +10,17 @@
 
 4. Avaliar o processo de medição, atividade a qual são avaliados os resultados gerados pela execução do processo, e identificar possíveis melhorias. 
 
+<h2>Descrição das etapas do modelo de processo</h2>
 
+| Atividade | Número | Descrição | Responsáveis |
+|-----------|--------|-----------|--------------|
+|Definir contexto | 1 | Define o contexto e os limites do projeto | Equipe de GPP e MDS| 
+|Identificar necessidades do cliente | 2 |Identificar e entender as necessidades da organização | Equipe de GPP e MDS|
+|Selecionar área de melhoria | 3 | Selecionar a partir do contexto e identificação das necessidades do cliente as áreas que mais agregam valor ao cliente ao serem medidas e analisadas| Equipe de Medição e Análise|
+|Criar projeto de medição | 4 |Definir o projeto de medição, adaptando-o no contexto do projeto e seguindo as necessidades do projeto. | Equipe de Medição nálisee A|
+|Definir objetivos, questões e métricas | 5 |Definição dos objetivos, métricas e questões pertinentes ao plano de medição | Equipe de Medição e Análise|
+|Executar plano de medições | 6 | Processo responsável por aplicar o plano de medição sobre no projeto que contém coleta e análise de dados. | Equipe de Medição e Análise|
+|Organizar dados coletados | 7 | Organização dos dados coletados no relatório das medições | Equipe de Medição e Análise|
+|Interpretar dados coletados | 8 | Responsável por interpretar e entender os resultados obtidos | Equipe de Medição e Análise|
+|Entrega do resultado das medições | 9 | Responsável por apresentar a análise realizada, assim como ações a serem tomadas para o cliente | Equipe de Medição e Análise|
+ 
