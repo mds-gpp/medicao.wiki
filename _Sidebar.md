@@ -56,14 +56,5 @@
 * [[Trello]]
 * [[Quadro de Requisitos]]
 
-### Monitoramento de Sprints
-* [[Sprint 1]]
-* [[Sprint 2]]
-* [[Sprint 3]]
-
-### **Ferramentas Utilizadas**
-* [GitHub Pages](https://pages.github.com/)
-* [Google Drive](https://drive.google.com/)
-
 ### **Referências Bibliográficas**
 * [[Referências]]
