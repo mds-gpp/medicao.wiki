@@ -1,6 +1,6 @@
-| Data | Versão | Descrição | Autor(es) |
-|:----:|:------:|:---------:|:-----:|
-|19/09/2017|1.0|Versão inicial|Emanuel|
+| Data | Versão | Autor(es) |
+|:----:|:------:|:-----:|
+|19/09/2017|Last version | Geovanne Santos |
 
 <h2> Questões de pessoas</h2>
 <p>
@@ -12,10 +12,11 @@
 <p>
 -Atendeu aos requisitos do cliente?<br />
 -Está bem documentado o código?<br/>
+-A wiki está atualizada em relação ao software?<br/>
 </p>
-<h2> Questões do processo</h2>
+<h2> Questões do projeto</h2>
 <p>
 -O quão fiel o cronograma estimado é?<br />
--O quanto a equipe está se esforçando?<br />
+-A equipe de mds e gpp conseguiu seguir a metodologia referente a release 1 e 2?<br />
 - A equipe tomou medidas corretivas no sentido de evitar a paralisação do trabalho?
 </p>
