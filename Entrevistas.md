@@ -1,1 +1,0 @@
-neste caso as entervistas serao realizadas com alunos , que participaram dos projetos em analise, visando elucidar as perguntas focando-se nos tres eixos: pessoas, recursos e insituições. 
